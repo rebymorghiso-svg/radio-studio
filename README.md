@@ -1,4 +1,4 @@
-# MMS Radio Studio Mobile 0.5.0
+# MMS Radio Studio Mobile 0.5.1
 
 Aggiornamento incrementale dalla versione 0.4.1. Nessuna dipendenza da installare, servizio vocale attivato o costo aggiuntivo. I file restano nell'archivio IndexedDB `MMSRadioStudio` e le impostazioni nelle chiavi locali già esistenti.
 
@@ -10,7 +10,7 @@ La preparazione italiana legge prezzi, centesimi, orari e sigle comuni; si può 
 
 ## Musica, spot e jingle
 
-- Importa file compatibili e autorizzati; conserva gli originali. Limite di 200 MB per file e verifica dello spazio disponibile, ove supportata dal browser.
+- Importa file compatibili e autorizzati; conserva gli originali. Limite di 200 MB per file e verifica tramite il salvataggio effettivo, senza bloccare l’importazione sulla stima dello spazio del browser.
 - Riordina con ↑/↓; il brano in riproduzione conserva la propria identità e non riparte durante un riordino.
 - Seleziona “Spot” o “Jingle” prima dell'importazione; “Tipo” cambia la categoria di un elemento esistente.
 - La rotazione a minuti già esistente resta disponibile. In modalità “ogni N brani”, spot e jingle passano fra un brano completato e il successivo, in sequenza. Il tasto Prossimo annulla l'annuncio corrente, senza lasciare callback che saltino altri brani.
@@ -24,7 +24,7 @@ L'anteprima distingue abbinati, mancanti, ambigui e ripetizioni. “Applica ordi
 
 ## Offline e iPhone/iPad
 
-Cache app versionata `mms-radio-mobile-050`, con aggiornamento delle sole cache Radio Studio. File audio importati in IndexedDB; nessuna promessa offline per sorgenti remote. L'app può funzionare anche offline dopo il primo caricamento riuscito. Lo spazio del browser può essere eliminato dal sistema o dall'utente: conserva sempre i file originali.
+Cache app versionata `mms-radio-mobile-051`, con aggiornamento delle sole cache Radio Studio. File audio importati in IndexedDB; nessuna promessa offline per sorgenti remote. L'app può funzionare anche offline dopo il primo caricamento riuscito. Lo spazio del browser può essere eliminato dal sistema o dall'utente: conserva sempre i file originali.
 
 Avvia l'audio con un gesto sul dispositivo. Media Session gestisce ripresa, pausa e prossimo ove disponibile. Su iOS/iPadOS sintesi vocale e cambi automatici di sorgente possono interrompersi con blocco schermo o in background. Non è garantita continuità non collaudata. Per una lunga diffusione a schermo bloccato, un singolo file audio già montato riduce i cambi di sorgente, ma va comunque provato sul dispositivo. Il pulsante schermo acceso usa soltanto Wake Lock, se supportato.
 
@@ -35,3 +35,7 @@ Test senza dipendenze: `node --test`. I test controllano voce italiana assente/p
 Backup di base: commit `13f5d742dfcabb6077da5d9045f05f44b623bd9c`, tag locale `backup/zip07-20261130-041` e bundle completo. Il rollback del codice va fatto con un nuovo commit di ripristino, senza reset forzati o cancellazioni di IndexedDB/localStorage. Per tornare all'app precedente anche offline occorre ripristinare i suoi asset e rilasciare un nuovo identificativo cache: non cancellare l'archivio audio.
 
 Pubblicazione sul GitHub Pages già esistente, dal ramo `main`, solo dopo autorizzazione. Nessuna modifica a MMS Mood Music o ad altri progetti.
+
+## Correzione 0.5.1 — Aggiungi brani
+
+Rimosso il blocco preventivo su storage.estimate: una stima errata o che non risponde non impedisce più l’importazione. La transazione IndexedDB verifica il salvataggio reale. Conteggi e avvisi sono visibili accanto al pulsante, distinguendo file salvati, temporanei e non importati; la selezione viene reimpostata anche in caso di errore. Le raccolte esistenti non vengono cancellate. Il selettore nativo Chromium è collaudato con file WAV reali, stima piena e stima bloccata, inclusa riapertura e verifica dei file persistiti.
