@@ -39,3 +39,10 @@ Pubblicazione sul GitHub Pages già esistente, dal ramo `main`, solo dopo autori
 ## Correzione 0.5.1 — Aggiungi brani
 
 Rimosso il blocco preventivo su storage.estimate: una stima errata o che non risponde non impedisce più l’importazione. La transazione IndexedDB verifica il salvataggio reale. Conteggi e avvisi sono visibili accanto al pulsante, distinguendo file salvati, temporanei e non importati; la selezione viene reimpostata anche in caso di errore. Le raccolte esistenti non vengono cancellate. Il selettore nativo Chromium è collaudato con file WAV reali, stima piena e stima bloccata, inclusa riapertura e verifica dei file persistiti.
+
+
+## 0.5.2 — avvio e uscita audio
+
+Avvia senza brani apre il selettore e mostra cosa fare. Gli archivi sono locali al dispositivo: PC, iPhone e iPad non si scambiano automaticamente i file. Lettore audio visibile per riproduzione autorizzata dal tocco e messaggi in caso di formato o permesso non supportato.
+
+Casse / uscita audio usa il selettore disponibile nel browser, AirPlay in Safari quando esposto, oppure le uscite già abbinate su Windows. Non effettua scansioni Bluetooth audio né richiede permessi microfono per identificare le casse. Per abbinare un nuovo dispositivo usare le impostazioni Bluetooth del sistema. Voci sintetiche di sistema seguono l’uscita predefinita del sistema. Nessun servizio aggiunto, nessun dato locale cancellato. Safari/iPhone fisico e casse reali richiedono collaudo sul dispositivo.
