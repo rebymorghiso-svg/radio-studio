@@ -1,3 +1,9 @@
+Versione 0.6.1: collegamento locale PC/iPad/iPhone, senza servizi cloud attivati. Vedi SHARED_LIBRARY.md. Kokoro rimosso; audio e impostazioni precedenti conservati.
+
+# Candidato Shared Library 0.6.0
+
+La versione pubblicata resta 0.5.4. Libreria privata, regia remota e sponsor sono sul ramo separato e richiedono configurazione cloud e autorizzazione prima della pubblicazione. Vedi [SHARED_LIBRARY.md](SHARED_LIBRARY.md). Nessun audio o segreto nel repository.
+
 # MMS Radio Studio Mobile 0.5.1
 
 Aggiornamento incrementale dalla versione 0.4.1. Nessuna dipendenza da installare, servizio vocale attivato o costo aggiuntivo. I file restano nell'archivio IndexedDB `MMSRadioStudio` e le impostazioni nelle chiavi locali già esistenti.
