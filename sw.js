@@ -1,5 +1,5 @@
-const CACHE='mms-radio-mobile-061-icons1';
-const FILES=['./','./index.html','./radio-core.js','./manifest.webmanifest','./icon.svg','./icon-180-v061.png','./icon-192-v061.png','./icon-512-v061.png','./shared/client.mjs','./shared/core.mjs','./shared/sha256.mjs'];
+const CACHE='mms-radio-mobile-061-cycle';
+const FILES=['./','./index.html','./radio-core-v062.js','./manifest.webmanifest','./icon.svg','./icon-180-v061.png','./icon-192-v061.png','./icon-512-v061.png','./shared/client-v062.mjs','./shared/core.mjs','./shared/sha256.mjs'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('mms-radio-mobile-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{const request=event.request,url=new URL(request.url);if(request.method!=='GET'||url.origin!==self.location.origin)return;const base=new URL('./',self.location.href);const known=FILES.some(file=>new URL(file,base).pathname===url.pathname);if(!known)return;
