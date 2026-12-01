@@ -1,3 +1,5 @@
+Aggiornamento 01/12/2026: su richiesta esplicita del titolare, eliminata la conferma manuale delle licenze per i file della libreria locale. Nuove importazioni locali subito disponibili; accesso, pairing e ruoli invariati. Le indicazioni precedenti sulla conferma manuale sono superate per la modalità locale.
+
 # Modalità locale approvata · 0.6.1
 
 La configurazione scelta usa il PC sulla stessa rete Wi-Fi di iPad/iPhone. Nessun account Cloudflare, Worker, R2 o servizio a pagamento viene attivato. Il backend Cloudflare rimane soltanto codice facoltativo non attivato e non è necessario.
