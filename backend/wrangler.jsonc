@@ -1,0 +1,36 @@
+{
+  "name": "mms-radio-private-library",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-10-24",
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "STATION",
+        "class_name": "RadioStation"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "RadioStation"
+      ]
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "AUDIO",
+      "bucket_name": "mms-radio-private-audio"
+    }
+  ],
+  "vars": {
+    "ALLOWED_ORIGIN": "https://rebymorghiso-svg.github.io",
+    "STATION_NAME": "two-barladies",
+    "DEPLOY_APPROVED": "false"
+  },
+  "observability": {
+    "enabled": false
+  }
+}
