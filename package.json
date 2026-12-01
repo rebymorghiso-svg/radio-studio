@@ -3,7 +3,7 @@
   "version": "0.6.1",
   "private": true,
   "scripts": {
-    "test": "node --test tests/core.test.cjs tests/app.test.cjs tests/audio-output.test.cjs tests/sw.test.cjs tests/shared-core.test.mjs tests/shared-hash.test.mjs tests/shared-auto-audio.test.cjs",
+    "test": "node --test tests/core.test.cjs tests/app.test.cjs tests/audio-output.test.cjs tests/sw.test.cjs tests/shared-core.test.mjs tests/shared-hash.test.mjs tests/shared-auto-audio.test.cjs tests/playback-recovery.test.cjs",
     "check:deployment": "node backend/check-deployment.mjs",
     "local:setup": "node local/setup.mjs",
     "local:start": "node local/server.mjs"
