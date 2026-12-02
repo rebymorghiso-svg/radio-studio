@@ -22,7 +22,7 @@ const allowedHost=host=>[`${config.ip}:${port}`,`localhost:${port}`,`127.0.0.1:$
 function safe(req){return privateIP(req.socket.remoteAddress)&&allowedHost(req.headers.host)&&(!req.headers.origin||allowed.has(req.headers.origin))}
 function json(res,data,status=200){res.writeHead(status,{'content-type':'application/json','cache-control':'no-store','x-content-type-options':'nosniff'});res.end(JSON.stringify(data))}
 const types={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.webmanifest':'application/manifest+json','.png':'image/png','.svg':'image/svg+xml','.css':'text/css'};
-const shell=new Set(['index.html','radio-core.js','radio-core-v062.js','manifest.webmanifest','sw.js','icon.svg','icon-180.png','icon-192.png','icon-512.png','shared/client.mjs','shared/client-v062.mjs','shared/core.mjs','shared/sha256.mjs']);
+const shell=new Set(['index.html','radio-core.js','radio-core-v062.js','radio-install-v063.js','manifest.webmanifest','sw.js','icon.svg','icon-180.png','icon-192.png','icon-512.png','icon-180-v061.png','icon-192-v061.png','icon-512-v061.png','shared/client.mjs','shared/client-v062.mjs','shared/client-v063.mjs','shared/core.mjs','shared/sha256.mjs']);
 let importing=false,progress={state:'idle'};
 async function importFolder(){if(importing)return;importing=true;progress={state:'running',done:0,added:0,unchanged:0,errors:[]};try{
  const folder=await realpath(config.folder),names=[['01 - MUSICA','music'],['05 - NUOVI BRANI','music'],['02 - SPOT','spot'],['03 - JINGLE','jingle'],['07 - SPONSOR','sponsor']];
