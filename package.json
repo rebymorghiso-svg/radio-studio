@@ -3,7 +3,7 @@
   "version": "0.6.1",
   "private": true,
   "scripts": {
-    "test": "node --test tests/core.test.cjs tests/app.test.cjs tests/audio-output.test.cjs tests/sw.test.cjs tests/shared-core.test.mjs tests/shared-hash.test.mjs tests/shared-auto-audio.test.cjs tests/playback-recovery.test.cjs tests/music-rotation.test.cjs tests/music-priority.test.cjs tests/audio-replacement.test.cjs tests/decade-choice.test.cjs tests/decades.test.cjs tests/rotation-resume.test.cjs tests/tail-cues.test.cjs tests/app-updates.test.cjs",
+    "test": "node --test tests/core.test.cjs tests/app.test.cjs tests/audio-output.test.cjs tests/sw.test.cjs tests/shared-core.test.mjs tests/shared-hash.test.mjs tests/shared-auto-audio.test.cjs tests/playback-recovery.test.cjs tests/music-rotation.test.cjs tests/music-priority.test.cjs tests/audio-replacement.test.cjs tests/decade-choice.test.cjs tests/decades.test.cjs tests/rotation-resume.test.cjs tests/tail-cues.test.cjs tests/app-updates.test.cjs tests/stability-sync.test.cjs tests/switch-recovery.test.cjs tests/connection-resume.test.cjs",
     "check:deployment": "node backend/check-deployment.mjs",
     "local:setup": "node local/setup.mjs",
     "local:start": "node local/server.mjs"
