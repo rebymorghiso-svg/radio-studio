@@ -1,4 +1,4 @@
-const CACHE='mms-radio-mobile-077-isolated-players';
+const CACHE='mms-radio-mobile-078-unique-library';
 const FILES=['./','./index.html','./radio-core-v062.js','./manifest.webmanifest','./icon.svg','./icon-180-v061.png','./icon-192-v061.png','./icon-512-v061.png','./shared/client-v068.mjs','./radio-install-v063.js','./shared/core.mjs','./shared/sha256.mjs'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('mms-radio-mobile-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
