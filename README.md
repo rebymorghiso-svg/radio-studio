@@ -1,3 +1,6 @@
+# Collegamento e icona 0.8.0
+
+Il pannello di collegamento permette di cambiare l'indirizzo HTTPS privato del PC senza rifare l'associazione: verifica la risposta prima di salvare e mantiene token, identità del dispositivo e audio locale. Il pulsante indica esplicitamente che ricarica la pagina. Nessun aggiornamento automatico verso indirizzi non richiesti dall'utente. Riferimenti manifest e icone aggiornati; immagini originali MMS RADIO conservate.
 # Selezione e pubblicità 0.7.9
 
 La selezione musicale condivisa si salva nella configurazione già sincronizzata: pausa singola, selezione multipla, pausa/attivazione di tutto il catalogo. I file restano intatti. Non ci sono più priorità della cartella iniziale. Il ciclo locale esistente conserva i brani già avviati e vale per tutti i brani attivi, anche in random, dopo riapertura e riordino. I precaricamenti e gli errori di avvio non consumano nuovi brani. La riproduzione manuale rimane disponibile.
