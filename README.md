@@ -1,3 +1,14 @@
+# Selezione e pubblicità 0.7.9
+
+La selezione musicale condivisa si salva nella configurazione già sincronizzata: pausa singola, selezione multipla, pausa/attivazione di tutto il catalogo. I file restano intatti. Non ci sono più priorità della cartella iniziale. Il ciclo locale esistente conserva i brani già avviati e vale per tutti i brani attivi, anche in random, dopo riapertura e riordino. I precaricamenti e gli errori di avvio non consumano nuovi brani. La riproduzione manuale rimane disponibile.
+
+La Regia salva le modifiche condivise con il controllo di revisione esistente; i player le ricevono dalla sincronizzazione già presente. Offline continuano dall'ultima selezione ricevuta. Nessun servizio o polling aggiunto; lo storico resta sul dispositivo che trasmette. Un cambio di dispositivo trasmittente non trasferisce automaticamente lo storico.
+
+Il pannello Pubblicità mostra tutti gli spot locali disponibili, nome attività, messaggio e durata quando il browser la rende disponibile. L'aggiunta di file riutilizza l'importazione locale/condivisa. I Play manuali sfumano la musica tramite Web Audio, mettono lo spot in primo piano e riprendono il brano interrotto. Programmazione, jingle e vincoli sponsor restano al motore esistente. Su iPhone/iPad rimangono i limiti di avvio e background del browser: i test browser non costituiscono verifica su hardware iOS.
+
+Controlli mirati: ciclo unico e riapertura, pausa persistente senza cancellazione, brani nuovi/decenni senza priorità, errori che non consumano il giro, cache offline dei nuovi moduli; prova browser con configurazione condivisa, player indipendente e audio musica-spot-ripresa. Nessun nuovo spot o voce generato.
+
+---
 Versione 0.6.1: collegamento locale PC/iPad/iPhone, senza servizi cloud attivati. Vedi SHARED_LIBRARY.md. Kokoro rimosso; audio e impostazioni precedenti conservati.
 
 # Candidato Shared Library 0.6.0
